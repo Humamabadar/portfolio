@@ -7,7 +7,7 @@ window.PORTFOLIO = {
   location: 'Riyadh, Saudi Arabia',
   email: '',
   accent: '#a83d62',
-  portrait: 'assets/humama-portrait.png',
+  portrait: 'assets/humama-portrait.png.jpg',
   alternatePortrait: '',
   links: { whatsapp: '', instagram: '', linkedin: 'https://www.linkedin.com/in/humama-digital-marketer', github: '' },
   resume: '',
